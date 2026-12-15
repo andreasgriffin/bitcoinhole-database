@@ -302,6 +302,11 @@
       "value": "YES",
       "supported": true,
       "flag": "positive"
+    },
+    "input-signature-verification": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
     }
   },
   "signing-connectivity": {
@@ -319,6 +324,14 @@
       "value": "NO",
       "supported": false,
       "flag": "negative"
+    },
+    "bluetooth": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive",
+      "texts": [
+        "Bluetooth signing is supported for Jade and Jade Plus."
+      ]
     },
     "qr": {
       "value": "YES",
@@ -468,6 +481,17 @@
         {
           "title": "Tor Configuration",
           "url": "https://bitcoin-safe.org/en/knowledge/tor-config/"
+        }
+      ]
+    },
+    "compact-block-filters": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive",
+      "links": [
+        {
+          "title": "Compact Block Filters",
+          "url": "https://bitcoin-safe.org/en/knowledge/compact-block-filters/"
         }
       ]
     }
@@ -821,6 +845,11 @@
       "supported": true,
       "flag": "positive"
     },
+    "coldcard-mk5": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
     "coldcard-q": {
       "value": "YES",
       "supported": true,
@@ -831,12 +860,27 @@
       "supported": true,
       "flag": "positive"
     },
+    "bitbox02-nova-btconly": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
+    "bitbox02-nova-multi": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
     "keystone-3-pro": {
       "value": "YES",
       "supported": true,
       "flag": "positive"
     },
     "passport-core": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
+    "passport-prime": {
       "value": "YES",
       "supported": true,
       "flag": "positive"
@@ -871,6 +915,11 @@
       "supported": true,
       "flag": "positive"
     },
+    "ledger-flex": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
     "seedsigner": {
       "value": "YES",
       "supported": true,
@@ -882,6 +931,11 @@
       "flag": "positive"
     },
     "krux": {
+      "value": "YES",
+      "supported": true,
+      "flag": "positive"
+    },
+    "keycard-shell": {
       "value": "YES",
       "supported": true,
       "flag": "positive"

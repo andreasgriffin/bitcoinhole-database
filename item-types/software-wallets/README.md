@@ -132,9 +132,11 @@ All the features supported:
 | Signing | signing | Taproot Multi-sig (MuSig2) | taproot-multi-sig |
 | Signing | signing | Frost | frost |
 | Signing | signing | Sign Messages | message-signing |
+| Signing | signing | Verify Wallet Input Signatures | input-signature-verification |
 | Signing Connectivity | signing-connectivity | Sign via USB | usb |
 | Signing Connectivity | signing-connectivity | Sign via PSBT File | psbt-file |
 | Signing Connectivity | signing-connectivity | Sign via NFC | nfc |
+| Signing Connectivity | signing-connectivity | Sign via Bluetooth | bluetooth |
 | Signing Connectivity | signing-connectivity | Sign via QR | qr |
 | Signing Connectivity | signing-connectivity | UR2.0 Animated QRs | ur-2-animated-qrs |
 | Signing Connectivity | signing-connectivity | BBQr | bbqr |
@@ -161,6 +163,7 @@ All the features supported:
 | Full Node Integration | node-integration | Fulcrum Server Integration | fulcrum-server |
 | Full Node Integration | node-integration | Dojo Server Integration | dojo-server |
 | Full Node Integration | node-integration | Tor | tor |
+| Full Node Integration | node-integration | BIP157/158 Compact Block Filters | compact-block-filters |
 | Other Features | other-features | Encrypted Storage | encrypted-storage |
 | Other Features | other-features | Dark Mode | dark-mode |
 | Other Features | other-features | Wallet Rollover | wallet-rollover |
@@ -221,13 +224,19 @@ All the features supported:
 | Start OS Support | start-os-support | Reproducible Builds | start-os-reproducible-builds |
 | Hardware Wallets Support | hardware-wallets-support | Jade / Jade Plus | jade |
 | Hardware Wallets Support | hardware-wallets-support | Coldcard Mk4 | coldcard-mk4 |
+| Hardware Wallets Support | hardware-wallets-support | Coldcard Mk5 | coldcard-mk5 |
 | Hardware Wallets Support | hardware-wallets-support | Coldcard Q | coldcard-q |
 | Hardware Wallets Support | hardware-wallets-support | BitBox02 | bitbox02-btconly |
+| Hardware Wallets Support | hardware-wallets-support | BitBox02 Nova Bitcoin-only | bitbox02-nova-btconly |
+| Hardware Wallets Support | hardware-wallets-support | BitBox02 Nova Multi | bitbox02-nova-multi |
 | Hardware Wallets Support | hardware-wallets-support | Keystone 3 Pro | keystone-3-pro |
 | Hardware Wallets Support | hardware-wallets-support | Krux | krux |
+| Hardware Wallets Support | hardware-wallets-support | Keycard Shell | keycard-shell |
 | Hardware Wallets Support | hardware-wallets-support | Ledger Nano S Plus | ledger-nano-s-plus |
 | Hardware Wallets Support | hardware-wallets-support | Ledger Nano X | ledger-nano-x |
+| Hardware Wallets Support | hardware-wallets-support | Ledger Flex | ledger-flex |
 | Hardware Wallets Support | hardware-wallets-support | Passport Core | passport-core |
+| Hardware Wallets Support | hardware-wallets-support | Passport Prime | passport-prime |
 | Hardware Wallets Support | hardware-wallets-support | Portal | portal |
 | Hardware Wallets Support | hardware-wallets-support | SeedSigner | seedsigner |
 | Hardware Wallets Support | hardware-wallets-support | Specter DIY | specter-diy |
@@ -236,6 +245,7 @@ All the features supported:
 | Hardware Wallets Support | hardware-wallets-support | Trezor Model T | trezor-model-t |
 | Hardware Wallets Support | hardware-wallets-support | Trezor Safe 3 | trezor-safe-3 |
 | Hardware Wallets Support | hardware-wallets-support | Trezor Safe 5 | trezor-safe-5 |
+| Hardware Wallets Support | hardware-wallets-support | Trezor Safe 7 | trezor-safe-7 |
 | Paid Services | paid-services | Assisted Self-custody | assisted-self-custody |
 | Paid Services | paid-services | Inheritance Planning | inheritance-planning |
 
